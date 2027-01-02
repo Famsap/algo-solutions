@@ -1,5 +1,5 @@
 const assert = require("assert");
-const { solveNQueens } = require("../../solutions/javascript/practice<number>");
+const { solveNQueens } = require("../../solutions/javascript/practice72");
 
 assert.strictEqual(solveNQueens(1).length, 1);
 assert.strictEqual(solveNQueens(2).length, 0);
